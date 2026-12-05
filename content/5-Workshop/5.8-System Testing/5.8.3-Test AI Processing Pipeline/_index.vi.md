@@ -3,7 +3,6 @@ title: "3.8.3 Kiểm thử AI Processing Pipeline"
 date: 2024-01-01
 weight: 3
 chapter: false
-pre: "<b>3.8. </b>"
 ---
 
 

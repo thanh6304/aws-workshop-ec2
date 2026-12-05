@@ -3,7 +3,6 @@ title: "3.7.5 Protect Secrets with AWS Secrets Manager"
 date: 2024-01-01
 weight: 5
 chapter: false
-pre: "<b>3.7. </b>"
 ---
 
 

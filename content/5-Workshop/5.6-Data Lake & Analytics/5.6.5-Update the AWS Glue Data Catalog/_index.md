@@ -3,7 +3,6 @@ title: "3.6.5 Update the AWS Glue Data Catalog"
 date: 2024-01-01
 weight: 5
 chapter: false
-pre: "<b>3.6. </b>"
 ---
 
 

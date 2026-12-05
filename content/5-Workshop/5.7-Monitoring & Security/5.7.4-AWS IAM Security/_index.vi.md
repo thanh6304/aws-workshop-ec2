@@ -3,7 +3,6 @@ title: "3.7.4 Bảo mật quyền truy cập với AWS Identity and Access Manag
 date: 2024-01-01
 weight: 4
 chapter: false
-pre: "<b>3.7. </b>"
 ---
 
 

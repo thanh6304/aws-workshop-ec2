@@ -3,7 +3,6 @@ title: "3.7.6 Mã hóa dữ liệu bằng AWS Key Management Service (AWS KMS)"
 date: 2024-01-01
 weight: 6
 chapter: false
-pre: "<b>3.7. </b>"
 ---
 
 

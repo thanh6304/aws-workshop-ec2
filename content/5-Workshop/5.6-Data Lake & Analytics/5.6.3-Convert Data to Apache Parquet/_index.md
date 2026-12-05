@@ -3,7 +3,6 @@ title: "3.6.3 Convert Data to Apache Parquet"
 date: 2024-01-01
 weight: 3
 chapter: false
-pre: "<b>3.6. </b>"
 ---
 
 

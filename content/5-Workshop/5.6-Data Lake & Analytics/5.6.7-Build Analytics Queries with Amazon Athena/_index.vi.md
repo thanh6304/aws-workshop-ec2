@@ -3,7 +3,6 @@ title: "3.6.7 Xây dựng các truy vấn phân tích với Amazon Athena"
 date: 2024-01-01
 weight: 7
 chapter: false
-pre: "<b>3.6. </b>"
 ---
 
 

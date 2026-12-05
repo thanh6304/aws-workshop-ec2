@@ -3,7 +3,6 @@ title: "3.6.4 Partition Data for Amazon Athena"
 date: 2024-01-01
 weight: 4
 chapter: false
-pre: "<b>3.6. </b>"
 ---
 
 

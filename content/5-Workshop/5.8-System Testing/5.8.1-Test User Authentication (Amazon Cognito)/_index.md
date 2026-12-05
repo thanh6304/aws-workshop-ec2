@@ -3,7 +3,6 @@ title: "3.8.1 Test User Authentication with Amazon Cognito"
 date: 2024-01-01
 weight: 1
 chapter: false
-pre: "<b>3.8. </b>"
 ---
 
 

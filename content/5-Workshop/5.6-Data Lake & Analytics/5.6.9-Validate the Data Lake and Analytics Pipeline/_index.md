@@ -3,7 +3,6 @@ title: "3.6.9 Validate the Data Lake and Analytics Pipeline"
 date: 2024-01-01
 weight: 9
 chapter: false
-pre: "<b>3.6. </b>"
 ---
 
 
