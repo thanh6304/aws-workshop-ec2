@@ -1,5 +1,5 @@
 ---
-title: "2.3.4 Triển khai Amazon RDS PostgreSQL"
+title: "3.3.4 Triển khai Amazon RDS PostgreSQL"
 date: 2024-01-01
 weight: 4
 chapter: false

@@ -1,5 +1,5 @@
 ---
-title: "2.3.7 Tạo IAM Roles cho Lambda"
+title: "3.3.7 Tạo IAM Roles cho Lambda"
 date: 2024-01-01
 weight: 7
 chapter: false

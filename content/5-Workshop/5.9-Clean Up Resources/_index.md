@@ -1,8 +1,9 @@
 ---
-title: "2.9 Clean Up Resources"
+title: "Clean Up Resources"
 date: 2024-01-01
 weight: 9
 chapter: false
+pre: "<b>3.9. </b>"
 ---
 
 ## Overview

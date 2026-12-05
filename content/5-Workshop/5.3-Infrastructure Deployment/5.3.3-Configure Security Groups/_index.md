@@ -1,5 +1,5 @@
 ---
-title: "2.3.3 Configure Security Groups"
+title: "3.3.3 Configure Security Groups"
 date: 2024-01-01
 weight: 3
 chapter: false

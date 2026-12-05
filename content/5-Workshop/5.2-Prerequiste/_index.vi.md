@@ -1,9 +1,9 @@
 ---
 title: "Chuẩn bị"
 date: 2024-01-01
-weight: 2
+weight: 3
 chapter: false
-pre: "<b>2.2. </b>"
+pre: "<b>3.2. </b>"
 ---
 
 ## Tổng quan

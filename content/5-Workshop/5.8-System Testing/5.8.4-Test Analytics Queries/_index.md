@@ -1,8 +1,9 @@
 ---
-title: "2.8.4 Test Analytics Queries with Amazon Athena"
+title: "3.8.4 Test Analytics Queries with Amazon Athena"
 date: 2024-01-01
 weight: 4
 chapter: false
+pre: "<b>3.8. </b>"
 ---
 
 

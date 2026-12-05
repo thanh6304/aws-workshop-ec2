@@ -1,8 +1,9 @@
 ---
-title: "2.7.8 Kiểm tra và xác thực Monitoring & Security"
+title: "3.7.8 Kiểm tra và xác thực Monitoring & Security"
 date: 2024-01-01
 weight: 8
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 

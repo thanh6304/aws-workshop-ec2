@@ -1,8 +1,9 @@
 ---
-title: "2.8.1 Kiểm thử xác thực người dùng với Amazon Cognito"
+title: "3.8.1 Kiểm thử xác thực người dùng với Amazon Cognito"
 date: 2024-01-01
 weight: 1
 chapter: false
+pre: "<b>3.8. </b>"
 ---
 
 

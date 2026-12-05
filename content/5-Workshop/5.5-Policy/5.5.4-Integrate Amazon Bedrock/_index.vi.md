@@ -1,5 +1,5 @@
 ---
-title: "2.5.4 Tích hợp Amazon Bedrock"
+title: "3.5.4 Tích hợp Amazon Bedrock"
 date: 2024-01-01
 weight: 4
 chapter: false

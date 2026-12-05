@@ -1,8 +1,9 @@
 ---
-title: "2.7.3 Cấu hình thông báo với Amazon SNS"
+title: "3.7.3 Cấu hình thông báo với Amazon SNS"
 date: 2024-01-01
 weight: 3
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 

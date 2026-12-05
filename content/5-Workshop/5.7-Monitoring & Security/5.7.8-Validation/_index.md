@@ -1,8 +1,9 @@
 ---
-title: "2.7.8 Validate Monitoring and Security Configuration"
+title: "3.7.8 Validate Monitoring and Security Configuration"
 date: 2024-01-01
 weight: 8
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 

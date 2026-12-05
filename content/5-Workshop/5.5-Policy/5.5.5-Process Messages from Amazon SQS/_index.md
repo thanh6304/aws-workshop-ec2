@@ -1,5 +1,5 @@
 ---
-title: "2.5.5 Process Messages from Amazon SQS"
+title: "3.5.5 Process Messages from Amazon SQS"
 date: 2024-01-01
 weight: 5
 chapter: false

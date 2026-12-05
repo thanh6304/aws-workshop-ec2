@@ -1,8 +1,9 @@
 ---
-title: "2.9 Dọn dẹp tài nguyên"
+title: "Dọn dẹp tài nguyên"
 date: 2024-01-01
 weight: 9
 chapter: false
+pre: "<b>3.9. </b>"
 ---
 
 ## Tổng quan

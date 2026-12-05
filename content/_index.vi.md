@@ -13,9 +13,9 @@ chapter: false
 
 &emsp; **Email:** thanh.trduy63@gmail.com
 
-&emsp; **Trường:** Đại Học Công Nghệ TP.HCM
+&emsp; **Trường:** Đại Học Công Nghệ TP.HCM (HUTECH)
 
-&emsp; **Ngành:** Công nghệ thông tin
+&emsp; **Ngành:** Công nghệ phần mềm
 
 &emsp; **Lớp:** 22DTHJB1
 
@@ -25,11 +25,12 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 17/04/2026 đến ngày 30/07/2026
 
-![Ảnh đại diện của bạn](/images/avatar.jpg)
+![Ảnh chân dung Trần Duy Thành](/images/avatar.jpg)
 
 
 
 ### Nội dung báo cáo
 
-1.  [Proposal](2-Proposal/)
-2.  [Workshop](5-Workshop/)
+1.  [Worklog](1-Worklog/)
+2.  [Proposal](2-Proposal/)
+3.  [Workshop](5-Workshop/)

@@ -1,8 +1,9 @@
 ---
-title: "2.6.9 Kiểm tra và xác thực hệ thống phân tích dữ liệu"
+title: "3.6.9 Kiểm tra và xác thực hệ thống phân tích dữ liệu"
 date: 2024-01-01
 weight: 9
 chapter: false
+pre: "<b>3.6. </b>"
 ---
 
 

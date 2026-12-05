@@ -1,8 +1,9 @@
 ---
-title: "2.7.3 Configure Amazon SNS Notifications"
+title: "3.7.3 Configure Amazon SNS Notifications"
 date: 2024-01-01
 weight: 3
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 

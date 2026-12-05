@@ -1,8 +1,9 @@
 ---
-title: "2.8 Kiểm thử hệ thống"
+title: "Kiểm thử hệ thống"
 date: 2024-01-01
 weight: 8
 chapter: false
+pre: "<b>3.8. </b>"
 ---
 
 ## Tổng quan

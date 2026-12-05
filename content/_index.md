@@ -16,9 +16,9 @@ chapter: false
 
 &emsp; **Email:** thanh.trduy63@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology
+&emsp; **University:** Ho Chi Minh City University of Technology (HUTECH)
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** Software Engineering
 
 &emsp; **Class:** 22DTHJB1
 
@@ -28,9 +28,10 @@ chapter: false
 
 &emsp; **Internship Duration:** From 17/04/2026 to 30/07/2026
 
-![Your profile picture](/images/avatar.jpg)
+![Tran Duy Thanh - profile photo](/images/avatar.jpg)
 
 ### Report Content
 
-1.  [Proposal](2-Proposal/)
-2.  [Workshop](5-Workshop/)
+1.  [Worklog](1-Worklog/)
+2.  [Proposal](2-Proposal/)
+3.  [Workshop](5-Workshop/)

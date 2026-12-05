@@ -1,9 +1,9 @@
 ---
-title: "2.7 Monitoring & Security"
+title: "Monitoring & Security"
 date: 2024-01-01
 weight: 7
 chapter: true
-pre: "<b>2.7. </b>"
+pre: "<b>3.7. </b>"
 ---
 
 ## Giới thiệu

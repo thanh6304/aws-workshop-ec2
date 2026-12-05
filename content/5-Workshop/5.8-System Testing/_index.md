@@ -1,8 +1,9 @@
 ---
-title: "2.8 System Testing"
+title: "System Testing"
 date: 2024-01-01
 weight: 8
 chapter: false
+pre: "<b>3.8. </b>"
 ---
 
 ## Overview

@@ -1,8 +1,9 @@
 ---
-title: "2.6 Data Lake and Analytics"
+title: "Data Lake and Analytics"
 date: 2024-01-01
 weight: 6
 chapter: false
+pre: "<b>3.6. </b>"
 ---
 
 ## Overview

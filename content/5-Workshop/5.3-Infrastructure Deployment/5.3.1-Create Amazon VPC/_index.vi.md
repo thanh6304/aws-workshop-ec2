@@ -1,5 +1,5 @@
 ---
-title: "2.3.1 Tạo Amazon VPC"
+title: "3.3.1 Tạo Amazon VPC"
 date: 2024-01-01
 weight: 1
 chapter: false

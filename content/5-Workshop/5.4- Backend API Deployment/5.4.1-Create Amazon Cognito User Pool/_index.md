@@ -1,5 +1,5 @@
 ---
-title: "2.4.1 Create Amazon Cognito User Pool"
+title: "3.4.1 Create Amazon Cognito User Pool"
 date: 2024-01-01
 weight: 1
 chapter: false

@@ -1,5 +1,5 @@
 ---
-title: "2.4.5 Kết nối Lambda với Amazon RDS PostgreSQL"
+title: "3.4.5 Kết nối Lambda với Amazon RDS PostgreSQL"
 date: 2024-01-01
 weight: 5
 chapter: false

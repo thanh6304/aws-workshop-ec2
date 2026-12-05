@@ -1,8 +1,9 @@
 ---
-title: "2.6.8 Create Dashboard Views"
+title: "3.6.8 Create Dashboard Views"
 date: 2024-01-01
 weight: 8
 chapter: false
+pre: "<b>3.6. </b>"
 ---
 
 

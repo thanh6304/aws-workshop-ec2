@@ -1,5 +1,5 @@
 ---
-title: "2.4.6 Secure APIs with Amazon Cognito JWT"
+title: "3.4.6 Secure APIs with Amazon Cognito JWT"
 date: 2024-01-01
 weight: 6
 chapter: false

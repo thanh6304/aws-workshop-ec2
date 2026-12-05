@@ -1,5 +1,5 @@
 ---
-title: "2.3.5 Create Amazon S3 Data Lake"
+title: "3.3.5 Create Amazon S3 Data Lake"
 date: 2024-01-01
 weight: 5
 chapter: false

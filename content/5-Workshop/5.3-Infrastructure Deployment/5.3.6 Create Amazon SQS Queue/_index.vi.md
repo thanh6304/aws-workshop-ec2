@@ -1,5 +1,5 @@
 ---
-title: "2.3.6 Tạo Amazon SQS Queue"
+title: "3.3.6 Tạo Amazon SQS Queue"
 date: 2024-01-01
 weight: 6
 chapter: false

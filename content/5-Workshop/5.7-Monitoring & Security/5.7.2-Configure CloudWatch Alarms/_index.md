@@ -1,8 +1,9 @@
 ---
-title: "2.7.2-Configure CloudWatch Alarms"
+title: "3.7.2 Configure CloudWatch Alarms"
 date: 2024-01-01
 weight: 1
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 

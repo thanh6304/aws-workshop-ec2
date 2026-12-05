@@ -1,8 +1,9 @@
 ---
-title: "2.7.1 Giám sát hệ thống với Amazon CloudWatch"
+title: "3.7.1 Giám sát hệ thống với Amazon CloudWatch"
 date: 2024-01-01
 weight: 1
 chapter: false
+pre: "<b>3.7. </b>"
 ---
 
 
