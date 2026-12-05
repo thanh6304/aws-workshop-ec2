@@ -1,5 +1,5 @@
 ---
-title: "5.5.1 Create AWS Glue Data Catalog"
+title: "2.5.1 Create AWS Glue Data Catalog"
 date: 2024-01-01
 weight: 1
 chapter: false

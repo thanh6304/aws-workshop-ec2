@@ -1,5 +1,5 @@
 ---
-title: "5.5.2 Query Data with Amazon Athena"
+title: "2.5.2 Query Data with Amazon Athena"
 date: 2024-01-01
 weight: 2
 chapter: false

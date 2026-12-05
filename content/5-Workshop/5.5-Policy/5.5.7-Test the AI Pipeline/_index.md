@@ -1,5 +1,5 @@
 ---
-title: "5.5.7 Test the AI Pipeline"
+title: "2.5.7 Test the AI Pipeline"
 date: 2024-01-01
 weight: 7
 chapter: false

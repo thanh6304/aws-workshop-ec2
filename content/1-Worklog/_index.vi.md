@@ -4,6 +4,7 @@ date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
+draft: true
 ---
 
 **Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)

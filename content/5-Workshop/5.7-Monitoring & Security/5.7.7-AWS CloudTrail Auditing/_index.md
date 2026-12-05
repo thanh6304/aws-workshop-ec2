@@ -1,5 +1,5 @@
 ---
-title: "5.7.7 Audit AWS Resources with AWS CloudTrail"
+title: "2.7.7 Audit AWS Resources with AWS CloudTrail"
 date: 2024-01-01
 weight: 7
 chapter: false

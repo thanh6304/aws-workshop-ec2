@@ -1,5 +1,5 @@
 ---
-title: "5.3.5 Tạo Amazon S3 Data Lake"
+title: "2.3.5 Tạo Amazon S3 Data Lake"
 date: 2024-01-01
 weight: 5
 chapter: false
@@ -103,6 +103,8 @@ Create bucket
 | Object Ownership    | ACLs disabled           |
 | Block Public Access | Enable                  |
 
+> Chèn hình: Create Bucket
+
 ---
 
 ## Bước 4. Bật Versioning
@@ -142,6 +144,8 @@ ai-results/
 
 logs/
 ```
+
+> Chèn hình: Folder Structure
 
 ---
 

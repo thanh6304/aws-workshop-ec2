@@ -1,5 +1,5 @@
 ---
-title: "5.3.3 Cấu hình Security Groups"
+title: "2.3.3 Cấu hình Security Groups"
 date: 2024-01-01
 weight: 3
 chapter: false
@@ -123,6 +123,7 @@ Nhấn:
 Create Security Group
 ```
 
+> Chèn hình: Lambda Security Group
 
 ---
 
@@ -156,6 +157,7 @@ Thêm Rule:
 
 ✔ Chỉ các Lambda sử dụng Lambda-SG mới có quyền truy cập PostgreSQL.
 
+> Chèn hình: PostgreSQL Rule
 
 ---
 

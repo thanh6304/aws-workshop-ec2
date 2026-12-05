@@ -1,9 +1,9 @@
 ---
 title: "Workshop"
 date: 2026-06-07
-weight: 5
+weight: 2
 chapter: false
-pre: " <b> 5. </b> "
+pre: " <b> 2. </b> "
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-title: "5.4.2 Configure AWS Secrets Manager"
+title: "2.4.2 Configure AWS Secrets Manager"
 date: 2024-01-01
 weight: 2
 chapter: false

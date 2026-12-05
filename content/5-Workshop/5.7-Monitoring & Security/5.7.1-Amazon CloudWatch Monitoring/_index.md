@@ -1,5 +1,5 @@
 ---
-title: "5.7.1 Monitor the System with Amazon CloudWatch"
+title: "2.7.1 Monitor the System with Amazon CloudWatch"
 date: 2024-01-01
 weight: 1
 chapter: false

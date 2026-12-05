@@ -1,5 +1,5 @@
 ---
-title: "5.7.2 Organize the Amazon S3 Data Lake"
+title: "2.7.2-Configure CloudWatch Alarms"
 date: 2024-01-01
 weight: 1
 chapter: false

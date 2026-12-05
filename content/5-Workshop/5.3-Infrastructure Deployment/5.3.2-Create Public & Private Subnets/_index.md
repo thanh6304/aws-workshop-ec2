@@ -1,5 +1,5 @@
 ---
-title: "5.3.2 Create Public and Private Subnets"
+title: "2.3.2 Create Public and Private Subnets"
 date: 2024-01-01
 weight: 2
 chapter: false

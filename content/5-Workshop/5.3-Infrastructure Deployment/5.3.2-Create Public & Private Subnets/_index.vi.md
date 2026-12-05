@@ -1,5 +1,5 @@
 ---
-title: "5.3.2 Tạo Public và Private Subnets"
+title: "2.3.2 Tạo Public và Private Subnets"
 date: 2024-01-01
 weight: 2
 chapter: false
@@ -139,6 +139,7 @@ Danh sách Subnets sẽ hiển thị:
 | Private-Subnet-A | 10.0.11.0/24 | ap-southeast-1a |
 | Private-Subnet-B | 10.0.12.0/24 | ap-southeast-1b |
 
+> Chèn hình: Subnet List
 
 ---
 

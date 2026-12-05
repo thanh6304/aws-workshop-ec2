@@ -1,5 +1,5 @@
 ---
-title: "5.5.4 Tích hợp Amazon Bedrock"
+title: "2.5.4 Tích hợp Amazon Bedrock"
 date: 2024-01-01
 weight: 4
 chapter: false
@@ -113,6 +113,8 @@ Request access
 ```
 
 Chờ AWS phê duyệt (nếu cần).
+
+> Chèn hình: Model Access
 
 ---
 

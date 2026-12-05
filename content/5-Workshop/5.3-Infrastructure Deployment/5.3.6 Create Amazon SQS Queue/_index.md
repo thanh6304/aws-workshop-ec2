@@ -1,5 +1,5 @@
 ---
-title: "5.3.6 Create Amazon SQS Queue"
+title: "2.3.6 Create Amazon SQS Queue"
 date: 2024-01-01
 weight: 6
 chapter: false

@@ -1,5 +1,5 @@
 ---
-title: "5.3.4 Triển khai Amazon RDS PostgreSQL"
+title: "2.3.4 Triển khai Amazon RDS PostgreSQL"
 date: 2024-01-01
 weight: 4
 chapter: false
@@ -77,6 +77,8 @@ Chọn:
 Databases
 ```
 
+> Chèn hình: Amazon RDS Dashboard
+
 ---
 
 ## Bước 2. Tạo DB Subnet Group
@@ -106,6 +108,8 @@ Chọn hai Private Subnets:
 - Private-Subnet-A
 - Private-Subnet-B
 
+> Chèn hình: DB Subnet Group
+
 ---
 
 ## Bước 3. Tạo Database
@@ -134,6 +138,8 @@ Thiết lập:
 | Engine | PostgreSQL |
 | Version | PostgreSQL 16.x (hoặc phiên bản ổn định mới nhất) |
 
+> Chèn hình: Database Engine
+
 ---
 
 ## Bước 5. Chọn Template
@@ -161,6 +167,8 @@ nếu không sử dụng Free Tier.
 | DB Instance Identifier | ai-supplychain-db |
 | Master Username | postgres |
 | Master Password | ******** |
+
+> Chèn hình: Database Settings
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "5.5.6 Store AI Analysis Results"
+title: "2.5.6 Store AI Analysis Results"
 date: 2024-01-01
 weight: 6
 chapter: false
@@ -114,7 +114,7 @@ Verify that completed AI requests contain summaries and recommendations.
 ## Expected Outcome
 
 After completing this section, AI analysis results are persisted in Amazon RDS PostgreSQL, enabling dashboards, reporting features, and historical analysis.---
-title: "5.5.6 Store AI Analysis Results"
+title: "2.5.6 Store AI Analysis Results"
 date: 2024-01-01
 weight: 6
 chapter: false

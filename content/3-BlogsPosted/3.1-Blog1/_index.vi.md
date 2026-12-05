@@ -4,6 +4,7 @@ date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
+draft: true
 ---
 # AWS Lambda – Chạy code mà không cần quản lý máy chủ
 
@@ -148,6 +149,8 @@ Theo mình, đây là một dịch vụ rất đáng để tìm hiểu đối v�
 ---
 
 ## Hình ảnh minh họa
+
+*(Chèn hình ảnh kiến trúc AWS Lambda hoặc sơ đồ Serverless tại đây.)*
 
 ---
 

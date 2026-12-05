@@ -1,5 +1,5 @@
 ---
-title: "5.5.1 Tạo AWS Glue Data Catalog"
+title: "2.5.1 Tạo AWS Glue Data Catalog"
 date: 2024-01-01
 weight: 1
 chapter: false
@@ -110,6 +110,8 @@ Nhấn:
 ```
 Create Database
 ```
+
+> Chèn hình: Create Glue Database
 
 ---
 
@@ -225,6 +227,8 @@ reports
 ```
 
 Các bảng này sẽ được Amazon Athena sử dụng để thực hiện truy vấn SQL.
+
+> Chèn hình: Glue Tables
 
 ---
 

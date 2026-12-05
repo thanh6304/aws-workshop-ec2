@@ -1,5 +1,5 @@
 ---
-title: "5.5.2 Truy vấn dữ liệu bằng Amazon Athena"
+title: "2.5.2 Truy vấn dữ liệu bằng Amazon Athena"
 date: 2024-01-01
 weight: 2
 chapter: false
@@ -89,6 +89,8 @@ Save
 ```
 
 Athena sẽ lưu toàn bộ kết quả truy vấn vào thư mục này.
+
+> Chèn hình: Athena Settings
 
 ---
 

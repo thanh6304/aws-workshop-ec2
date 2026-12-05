@@ -1,5 +1,5 @@
 ---
-title: "5.4.3 Deploy Lambda Backend API"
+title: "2.4.3 Deploy Lambda Backend API"
 date: 2024-01-01
 weight: 3
 chapter: false

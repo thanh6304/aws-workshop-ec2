@@ -3,7 +3,7 @@ title: "Prerequisite"
 date: 2024-01-01
 weight: 2
 chapter: false
-pre: "<b>5.2. </b>"
+pre: "<b>2.2. </b>"
 ---
 
 ## Overview
@@ -136,6 +136,6 @@ After completing this section, you will have:
 - Everything ready for infrastructure deployment.
 <center>
 
-![Frontend & Authentication](/images/5-Workshop/5.2-Prerequisite/5.2.png)
+![Frontend & Authentication](/images/5-Workshop/5.2-Workshop-overview/5.2.png)
 
 <center>

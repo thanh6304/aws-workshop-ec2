@@ -1,5 +1,5 @@
 ---
-title: "5.3.7 Tạo IAM Roles cho Lambda"
+title: "2.3.7 Tạo IAM Roles cho Lambda"
 date: 2024-01-01
 weight: 7
 chapter: false
@@ -100,6 +100,7 @@ Nhấn:
 Next
 ```
 
+> Chèn hình: Create IAM Role
 
 ---
 
@@ -135,6 +136,7 @@ Nhấn:
 Create Role
 ```
 
+> Chèn hình: IAM Role Summary
 
 ---
 

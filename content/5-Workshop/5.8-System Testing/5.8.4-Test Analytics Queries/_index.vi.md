@@ -1,5 +1,5 @@
 ---
-title: "5.8.4 Kiểm thử truy vấn phân tích với Amazon Athena"
+title: "2.8.4 Kiểm thử truy vấn phân tích với Amazon Athena"
 date: 2024-01-01
 weight: 4
 chapter: false

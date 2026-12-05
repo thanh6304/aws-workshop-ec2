@@ -3,7 +3,7 @@ title: "Chuẩn bị"
 date: 2024-01-01
 weight: 2
 chapter: false
-pre: "<b>5.2. </b>"
+pre: "<b>2.2. </b>"
 ---
 
 ## Tổng quan
@@ -158,4 +158,4 @@ Sau khi hoàn thành bước chuẩn bị, bạn sẽ có:
 - Source code trên GitHub.
 - Môi trường phát triển hoàn chỉnh.
 - Sẵn sàng triển khai hạ tầng AWS ở các bước tiếp theo.
-  ![Frontend & Authentication](/images/5-Workshop/5.2-Prerequisite/5.2.png)
+  ![Frontend & Authentication](/images/5-Workshop/5.2-Workshop-overview/5.2.png)

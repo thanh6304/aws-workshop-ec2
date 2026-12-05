@@ -1,9 +1,10 @@
 ---
 title: "Self-Assessment"
 date: 2024-01-01
-weight: 6
+weight: 4
 chapter: false
-pre: " <b> 6. </b> "
+pre: " <b> 4. </b> "
+draft: true
 ---
 
 During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **April 17, 2026** to **July 30, 2026**, I had the opportunity to learn, develop my skills, and apply the knowledge I gained at university in a professional working environment.

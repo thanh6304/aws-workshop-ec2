@@ -1,5 +1,5 @@
 ---
-title: "5.6.6 Tạo Amazon Athena Workgroup"
+title: "2.6.6 Tạo Amazon Athena Workgroup"
 date: 2024-01-01
 weight: 6
 chapter: false

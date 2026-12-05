@@ -1,5 +1,5 @@
 ---
-title: "5.4.6 Bảo vệ API bằng Amazon Cognito JWT"
+title: "2.4.6 Bảo vệ API bằng Amazon Cognito JWT"
 date: 2024-01-01
 weight: 6
 chapter: false

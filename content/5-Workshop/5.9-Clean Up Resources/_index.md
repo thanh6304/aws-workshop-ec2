@@ -1,5 +1,5 @@
 ---
-title: "5.9 Clean Up Resources"
+title: "2.9 Clean Up Resources"
 date: 2024-01-01
 weight: 9
 chapter: false

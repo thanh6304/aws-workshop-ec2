@@ -1,5 +1,5 @@
 ---
-title: "5.8.3 Kiểm thử AI Processing Pipeline"
+title: "2.8.3 Kiểm thử AI Processing Pipeline"
 date: 2024-01-01
 weight: 3
 chapter: false

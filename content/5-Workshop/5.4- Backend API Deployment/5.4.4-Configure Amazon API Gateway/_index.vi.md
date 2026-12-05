@@ -1,5 +1,5 @@
 ---
-title: "5.4.4 Cấu hình Amazon API Gateway"
+title: "2.4.4 Cấu hình Amazon API Gateway"
 date: 2024-01-01
 weight: 4
 chapter: false

@@ -1,5 +1,5 @@
 ---
-title: "5.5.3 Deploy AI Worker Lambda"
+title: "2.5.3 Deploy AI Worker Lambda"
 date: 2024-01-01
 weight: 3
 chapter: false

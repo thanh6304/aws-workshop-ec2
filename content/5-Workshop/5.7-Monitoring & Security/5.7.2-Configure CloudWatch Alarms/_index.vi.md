@@ -1,17 +1,18 @@
 ---
-title: "5.7.2 Cấu hình CloudWatch Alarms"
+title: "2.7.2 Configure CloudWatch Alarms"
 date: 2024-01-01
 weight: 2
 chapter: false
 ---
 
-## Tổng quan
 
-Amazon CloudWatch Alarms liên tục giám sát các chỉ số (Metrics) của các dịch vụ AWS và phát hiện các điều kiện hoạt động bất thường.
+## Overview
 
-Khi một chỉ số vượt quá ngưỡng (Threshold) đã được thiết lập, Alarm sẽ chuyển sang trạng thái **ALARM**. Ở phần tiếp theo, bạn sẽ cấu hình Amazon SNS để tự động gửi thông báo cho quản trị viên khi Alarm được kích hoạt.
+Amazon CloudWatch Alarms continuously monitor AWS service metrics and detect abnormal operating conditions.
 
-Trong bài thực hành này, bạn sẽ tạo CloudWatch Alarm cho các dịch vụ sau:
+When a metric crosses a defined threshold, the alarm changes to the **ALARM** state. In the next section, you will configure Amazon SNS to automatically notify administrators when alarms are triggered.
+
+In this workshop, you will create alarms for:
 
 - AWS Lambda
 - Amazon API Gateway
@@ -21,10 +22,10 @@ Trong bài thực hành này, bạn sẽ tạo CloudWatch Alarm cho các dịch 
 
 ---
 
-## Kiến trúc
+## Architecture
 
 ```text
-Các dịch vụ AWS
+AWS Services
       │
       ├── Lambda
       ├── API Gateway
@@ -35,44 +36,44 @@ Các dịch vụ AWS
                ▼
       Amazon CloudWatch
                │
-      CloudWatch Alarms
+       CloudWatch Alarms
                │
-      Thay đổi trạng thái Alarm
+        Alarm State Change
                │
                ▼
-      Amazon SNS (Phần tiếp theo)
+      Amazon SNS (Next Section)
 ```
 
 ---
 
-## Mục tiêu
+## Objectives
 
-Sau khi hoàn thành phần này, bạn sẽ có thể:
+After completing this section, you will:
 
-- Tạo CloudWatch Alarm.
-- Cấu hình ngưỡng cảnh báo (Threshold).
-- Theo dõi trạng thái của Alarm.
-- Chuẩn bị tích hợp Amazon SNS.
+- Create CloudWatch alarms.
+- Configure alarm thresholds.
+- Monitor alarm states.
+- Prepare for Amazon SNS integration.
 
 ---
 
-# Bước 1. Mở CloudWatch Alarms
+# Step 1. Open CloudWatch Alarms
 
-Truy cập **AWS Management Console**.
+Open the AWS Management Console.
 
-Điều hướng đến:
+Navigate to:
 
 ```text
 Amazon CloudWatch
 ```
 
-Chọn:
+Select:
 
 ```text
 Alarms
 ```
 
-Sau đó nhấn:
+Choose:
 
 ```text
 Create alarm
@@ -80,9 +81,9 @@ Create alarm
 
 ---
 
-# Bước 2. Tạo Alarm cho lỗi Lambda
+# Step 2. Create a Lambda Error Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 AWS/Lambda
@@ -90,21 +91,21 @@ AWS/Lambda
 Errors
 ```
 
-Chọn Lambda Function:
+Lambda function:
 
 ```text
 backend-api
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
-| Statistic | Sum |
-| Period | 5 Minutes |
+| Property  | Value          |
+| --------- | -------------- |
+| Statistic | Sum            |
+| Period    | 5 Minutes      |
 | Threshold | Greater than 0 |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 BackendLambdaErrors
@@ -112,22 +113,22 @@ BackendLambdaErrors
 
 ---
 
-# Bước 3. Tạo Alarm cho thời gian thực thi Lambda
+# Step 3. Create a Lambda Duration Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 Duration
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
+| Property  | Value   |
+| --------- | ------- |
 | Statistic | Average |
 | Threshold | 5000 ms |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 BackendLambdaDuration
@@ -135,22 +136,22 @@ BackendLambdaDuration
 
 ---
 
-# Bước 4. Tạo Alarm cho API Gateway
+# Step 4. Create an API Gateway Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 5XXError
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
-| Statistic | Sum |
+| Property  | Value          |
+| --------- | -------------- |
+| Statistic | Sum            |
 | Threshold | Greater than 0 |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 ApiGateway5XXErrors
@@ -158,22 +159,22 @@ ApiGateway5XXErrors
 
 ---
 
-# Bước 5. Tạo Alarm cho Amazon RDS
+# Step 5. Create an Amazon RDS Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 CPUUtilization
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
+| Property  | Value   |
+| --------- | ------- |
 | Statistic | Average |
-| Threshold | 80% |
+| Threshold | 80%     |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 RDSHighCPU
@@ -181,22 +182,22 @@ RDSHighCPU
 
 ---
 
-# Bước 6. Tạo Alarm cho Amazon SQS
+# Step 6. Create an Amazon SQS Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 ApproximateNumberOfMessagesVisible
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
-| Statistic | Average |
+| Property  | Value            |
+| --------- | ---------------- |
+| Statistic | Average          |
 | Threshold | Greater than 100 |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 SQSQueueDepth
@@ -204,22 +205,22 @@ SQSQueueDepth
 
 ---
 
-# Bước 7. Tạo Alarm cho Amazon Athena
+# Step 7. Create an Amazon Athena Alarm
 
-Chọn Metric:
+Metric:
 
 ```text
 FailedQueries
 ```
 
-Cấu hình:
+Configuration:
 
-| Thuộc tính | Giá trị |
-|------------|----------|
-| Statistic | Sum |
+| Property  | Value          |
+| --------- | -------------- |
+| Statistic | Sum            |
 | Threshold | Greater than 0 |
 
-Đặt tên Alarm:
+Alarm name:
 
 ```text
 AthenaFailedQueries
@@ -227,26 +228,26 @@ AthenaFailedQueries
 
 ---
 
-# Bước 8. Kiểm tra trạng thái Alarm
+# Step 8. Review Alarm Status
 
-Điều hướng đến:
+Navigate to:
 
 ```text
 CloudWatch → Alarms
 ```
 
-Ví dụ:
+Example:
 
-| Alarm | Trạng thái |
-|------------------------|------------|
-| BackendLambdaErrors | OK |
-| BackendLambdaDuration | OK |
-| ApiGateway5XXErrors | OK |
-| RDSHighCPU | OK |
-| SQSQueueDepth | OK |
-| AthenaFailedQueries | OK |
+| Alarm                 | State |
+| --------------------- | ----- |
+| BackendLambdaErrors   | OK    |
+| BackendLambdaDuration | OK    |
+| ApiGateway5XXErrors   | OK    |
+| RDSHighCPU            | OK    |
+| SQSQueueDepth         | OK    |
+| AthenaFailedQueries   | OK    |
 
-Khi một chỉ số vượt quá ngưỡng đã thiết lập, trạng thái sẽ chuyển thành:
+When a threshold is exceeded, the state changes to:
 
 ```text
 ALARM
@@ -254,42 +255,42 @@ ALARM
 
 ---
 
-# Bước 9. Xem lịch sử Alarm
+# Step 9. Review Alarm History
 
-Mở bất kỳ Alarm nào và chọn tab **History** để xem:
+Open any alarm and review the **History** tab to see:
 
-- Thời gian tạo Alarm.
-- Lịch sử thay đổi trạng thái.
-- Giá trị Metric tại thời điểm Alarm được kích hoạt.
-
----
-
-## Các phương pháp khuyến nghị
-
-- Đặt tên Alarm rõ ràng và thống nhất.
-- Thiết lập ngưỡng phù hợp với đặc điểm hoạt động của ứng dụng.
-- Thường xuyên kiểm tra lịch sử Alarm.
-- Chỉ tạo Alarm cho những Metric thực sự quan trọng.
-- Tích hợp Alarm với Amazon SNS để tự động gửi thông báo.
+- Alarm creation time.
+- State transitions.
+- Metric values when the alarm was triggered.
 
 ---
 
-## Kiểm tra kết quả
+## Best Practices
 
-Xác nhận rằng:
-
-- Tất cả các Alarm đã được tạo thành công.
-- Mỗi Alarm đều ở trạng thái **OK**.
-- Có thể xem Metric và lịch sử của từng Alarm.
-- Môi trường đã sẵn sàng để tích hợp với Amazon SNS.
+- Use clear and consistent alarm names.
+- Set thresholds based on application behavior.
+- Review alarm history regularly.
+- Create alarms only for meaningful metrics.
+- Integrate alarms with Amazon SNS for automated notifications.
 
 ---
 
-## Kết quả mong đợi
+## Verification
 
-Sau khi hoàn thành phần này, bạn đã:
+Verify that:
 
-- Cấu hình CloudWatch Alarm cho các dịch vụ AWS quan trọng.
-- Thiết lập các ngưỡng giám sát hoạt động.
-- Biết cách theo dõi trạng thái và lịch sử của Alarm.
-- Chuẩn bị hệ thống giám sát để gửi thông báo tự động thông qua Amazon SNS.
+- All alarms are created successfully.
+- Each alarm is in the **OK** state.
+- Alarm metrics and history are accessible.
+- The environment is ready for Amazon SNS integration.
+
+---
+
+## Expected Outcome
+
+After completing this section, you have:
+
+- Configured CloudWatch Alarms for critical AWS services.
+- Defined operational thresholds.
+- Learned how to monitor alarm states and history.
+- Prepared the monitoring system for automated notifications using Amazon SNS.

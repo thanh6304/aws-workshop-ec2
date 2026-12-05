@@ -3,7 +3,7 @@ title: "Triển khai hạ tầng AWS"
 date: 2024-01-01
 weight: 3
 chapter: false
-pre: "<b>5.3. </b>"
+pre: "<b>2.3. </b>"
 ---
 
 
@@ -49,6 +49,9 @@ Trong chương này chúng ta sẽ xây dựng các tài nguyên sau:
 - Amazon SQS
 - IAM Role
 
+> **Hình 5.3 - Infrastructure Architecture**
+
+*(Chèn sơ đồ Infrastructure tại đây)*
 
 ---
 

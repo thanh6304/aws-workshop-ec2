@@ -1,5 +1,5 @@
 ---
-title: "5.7.8 Validate Monitoring and Security Configuration"
+title: "2.7.8 Validate Monitoring and Security Configuration"
 date: 2024-01-01
 weight: 8
 chapter: false

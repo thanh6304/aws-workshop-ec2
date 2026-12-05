@@ -1,5 +1,5 @@
 ---
-title: "5.7.5 Bảo vệ thông tin bí mật với AWS Secrets Manager"
+title: "2.7.5 Bảo vệ thông tin bí mật với AWS Secrets Manager"
 date: 2024-01-01
 weight: 5
 chapter: false

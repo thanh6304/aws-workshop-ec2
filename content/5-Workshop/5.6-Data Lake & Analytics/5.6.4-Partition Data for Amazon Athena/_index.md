@@ -1,5 +1,5 @@
 ---
-title: "5.6.4 Partition Data for Amazon Athena"
+title: "2.6.4 Partition Data for Amazon Athena"
 date: 2024-01-01
 weight: 4
 chapter: false

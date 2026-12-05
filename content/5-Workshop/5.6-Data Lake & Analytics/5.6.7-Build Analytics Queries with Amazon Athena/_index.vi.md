@@ -1,5 +1,5 @@
 ---
-title: "5.6.7 Xây dựng các truy vấn phân tích với Amazon Athena"
+title: "2.6.7 Xây dựng các truy vấn phân tích với Amazon Athena"
 date: 2024-01-01
 weight: 7
 chapter: false

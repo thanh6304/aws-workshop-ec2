@@ -1,5 +1,5 @@
 ---
-title: "5.7.4 Secure Access with AWS Identity and Access Management (IAM)"
+title: "2.7.4 Secure Access with AWS Identity and Access Management (IAM)"
 date: 2024-01-01
 weight: 4
 chapter: false

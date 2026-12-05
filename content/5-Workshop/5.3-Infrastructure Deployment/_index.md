@@ -3,7 +3,7 @@ title: "Infrastructure Deployment"
 date: 2024-01-01
 weight: 3
 chapter: false
-pre: "<b>5.3. </b>"
+pre: "<b>2.3. </b>"
 ---
 
 
@@ -49,6 +49,9 @@ This section deploys the following AWS resources:
 - Amazon SQS
 - IAM Roles
 
+> **Figure 5.3 - Infrastructure Architecture**
+
+*(Insert Infrastructure Architecture Diagram Here)*
 
 ---
 

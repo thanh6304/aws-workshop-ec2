@@ -1,5 +1,5 @@
 ---
-title: "5.4.1 Create Amazon Cognito User Pool"
+title: "2.4.1 Create Amazon Cognito User Pool"
 date: 2024-01-01
 weight: 1
 chapter: false
@@ -59,7 +59,7 @@ User Pools
 ```
 
 ---
-![Amazon Cognito ](/images/5-Workshop/5.4-S3-onprem/5.4.1.png)
+![Amazon Cognito ](/images/5-Workshop/5.4-S3-onprem/5.3.4.png)
 
 ## Step 2. Create a User Pool
 

@@ -1,5 +1,5 @@
 ---
-title: "5.6.8 Tạo Dashboard Views"
+title: "2.6.8 Tạo Dashboard Views"
 date: 2024-01-01
 weight: 8
 chapter: false

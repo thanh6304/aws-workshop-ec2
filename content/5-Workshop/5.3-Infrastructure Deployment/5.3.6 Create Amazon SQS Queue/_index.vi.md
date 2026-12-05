@@ -1,5 +1,5 @@
 ---
-title: "5.3.6 Tạo Amazon SQS Queue"
+title: "2.3.6 Tạo Amazon SQS Queue"
 date: 2024-01-01
 weight: 6
 chapter: false
@@ -136,6 +136,7 @@ Standard Queue phù hợp với các tác vụ AI vì có khả năng mở rộn
 | Delivery Delay       | 0                   |
 | Maximum Message Size | 256 KB              |
 
+> Chèn hình: Queue Configuration
 
 ---
 
@@ -179,6 +180,7 @@ Danh sách Queue sẽ hiển thị:
 | ai-processing-queue |
 | ai-processing-dlq   |
 
+> Chèn hình: Queue List
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "5.5.4 Integrate Amazon Bedrock"
+title: "2.5.4 Integrate Amazon Bedrock"
 date: 2024-01-01
 weight: 4
 chapter: false

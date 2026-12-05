@@ -1,5 +1,5 @@
 ---
-title: "5.3.1 Tạo Amazon VPC"
+title: "2.3.1 Tạo Amazon VPC"
 date: 2024-01-01
 weight: 1
 chapter: false
@@ -96,6 +96,7 @@ Nhập các thông tin sau:
 | IPv6 CIDR           | No IPv6            |
 | Tenancy             | Default            |
 
+> Chèn hình: Create VPC
 
 ---
 
@@ -131,6 +132,7 @@ Edit VPC Settings
 
 Bật cả hai tùy chọn.
 
+> Chèn hình: Edit DNS Settings
 
 ---
 

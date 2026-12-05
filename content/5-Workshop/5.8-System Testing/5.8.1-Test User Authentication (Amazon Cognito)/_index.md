@@ -1,5 +1,5 @@
 ---
-title: "5.8.1 Test User Authentication with Amazon Cognito"
+title: "2.8.1 Test User Authentication with Amazon Cognito"
 date: 2024-01-01
 weight: 1
 chapter: false

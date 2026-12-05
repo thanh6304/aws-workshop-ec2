@@ -1,5 +1,5 @@
 ---
-title: "5.6.9 Validate the Data Lake and Analytics Pipeline"
+title: "2.6.9 Validate the Data Lake and Analytics Pipeline"
 date: 2024-01-01
 weight: 9
 chapter: false
